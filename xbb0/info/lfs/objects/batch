@@ -1,0 +1,1 @@
+{"transfer":"basic","objects":[{"oid":"ca0ed2508fe91889d96127765bad45419cbb6b679cdac7ea7331c9d25dbf732a","size":19,"authenticated":true,"actions":{"download":{"href":"https://cdn.statically.io/gh/nEpuro/gv-xbb-oob@main/xbb0/info/lfs/objects/blob","header":{},"expires_in":86400}}}],"hash_algo":"sha256"}
